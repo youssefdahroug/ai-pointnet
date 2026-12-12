@@ -1,0 +1,5 @@
+weights/
+cache/
+ModelNet10/
+*.zip
+__pycache__/
